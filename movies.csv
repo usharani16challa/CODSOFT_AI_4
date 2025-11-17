@@ -1,0 +1,7 @@
+movie_id,title,genre
+1,The Matrix,Action|Sci-Fi
+2,Inception,Action|Sci-Fi|Thriller
+3,Interstellar,Adventure|Sci-Fi|Drama
+4,The Godfather,Crime|Drama
+5,The Dark Knight,Action|Crime|Drama
+6,La La Land,Romance|Musical|Drama
